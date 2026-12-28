@@ -36,7 +36,7 @@
  * 🫧 Icon Libraries & Licenses:
  * - Heroicons (MIT): https://heroicons.com
  *   - ©️ 2026 Tailwind Labs, Inc.: https://github.com/tailwindlabs/heroicons/blob/master/LICENSE
-============================================================================== -->
+ * ==============================================================================
  */
 
 (function() {
